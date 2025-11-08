@@ -1,0 +1,143 @@
+body {
+    height: 100%;
+    background: linear-gradient(90deg, #695829, #c7ae6a, #695829);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    font-family: sans-serif;
+    margin: 0;
+}
+header {
+    display: flex;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    padding-top: 75px;
+}
+.head {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    height: 100px;
+    margin-right: 10px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+nav a {
+    font-weight: bold;
+    padding-right: 10px;
+}
+nav a:hover {
+    color: black;
+}
+.nombre {
+    font-size: 35px;
+}
+.links {
+    font-size: 30px;
+}
+/* INFO */ 
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 30px;
+}
+.lema_logo {
+    margin-top: 100px;
+    margin-left: 200px;
+}
+.sobre {
+    width: 60%;
+    justify-content: center;
+    margin-left: 20px;
+    padding: 50px;
+
+}
+.sobre__titulo {
+    text-align: center;
+    font-family: cursive;
+    font-style: oblique;
+    font-weight: 900;
+    font-size: 50px;
+}
+.sobre__text {
+    text-align: justify;
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+}
+.sobre__h3 {
+    text-align: center;
+    font-size: xx-large;
+    font-family: cursive;
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 60px;
+    margin: 30px;
+}
+.boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.boton a {
+    background-color: rgba(128, 128, 128, 0.473);
+    font: bold;
+    font-size: 60px;
+    padding: 20px;
+    border: 10px solid black;
+    border-radius: 35px;
+}
+.boton a:hover {
+    color: black;
+    border-color: rgba(255, 255, 255, 0.726);
+}
+/* Orientaciones */
+.orientaciones {
+    padding: 10px;
+    
+}
+.lista_desordenada {
+    margin: 0;
+}
+.orientacion {
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+.img_or {
+    align-items: center;
+    width: 350px;
+}
+.tic {
+    width: 400px;
+}
+.orientacion_li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.name {
+    align-items: center;
+    font-family: italic;
+    font-weight: bolder;
+    margin: 0 0;
+    margin-left: 50px;
+}
+.info {
+    align-items: center;
+    font-family: sans-serif;
+    text-align: justify;
+    font-weight: bolder;
+    font-style: oblique;
+    margin: 0 0;
+    margin-left: 10px;
+}

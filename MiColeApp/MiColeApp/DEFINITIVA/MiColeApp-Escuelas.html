@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Orientaciones académicas disponibles en MiColeApp" />
+    <link rel="stylesheet" href="style.css"/>
+    <title>MiColeApp - Escuelas</title>
+</head>
+<body>
+    <header>
+        <a href="../Yo/MiColeApp.html" class="logo-link" target="_blank">
+            <img src="../IMAGENES/image 4.png" alt="Logo de MiColeApp" class="logo" />
+            <h1 class="nombre">MiColeApp</h1>
+        </a>
+        <nav aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="../Yo/MiColeApp.html" class="nav-link" target="_blank">Inicio</a></li>
+                <li><a href="MiColeApp-Orientaciones.html" class="nav-link" aria-current="page" target="_blank">Orientaciones</a></li>
+                <li><a href="MiColeApp-Escuelas.html" class="nav-link" target="_blank">Escuelas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="orientaciones">
+    <section class="buscador-filtros">
+        <h2 class="titulo-buscador">Buscar escuelas por filtros</h2>
+        <form id="formulario-busqueda" class="formulario-busqueda">
+            <div class="campo-filtro">
+                <label for="orientacion">Orientación:</label>
+                <select id="orientacion" name="orientacion">
+                    <option value="">Todas</option>
+                    <option value="Ciencias Naturales">Ciencias Naturales</option>
+                    <option value="Economía y Administración">Economía y Administración</option>
+                    <option value="TIC">Tecnologías de la Información y la Comunicación (TIC)</option>
+                    <option value="Electronica">Electronica</option>
+                    <option value="Mecanica">Mecanica</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro">
+                <label for="ubicacion">Ubicación o barrio:</label>
+                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Palermo, La Plata, etc.">
+            </div>
+
+            <div class="campo-filtro campo-turno">
+                <label>Turno:</label>
+                <div class="grupo-turnos">
+                    <label>
+                        <input type="radio" name="turno" value="mañana"> Mañana
+                    </label>
+                    <label>
+                        <input type="radio" name="turno" value="tarde"> Tarde
+                    </label>
+                    <label>
+                        <input type="radio" name="turno" value=""> Ambos
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-buscar">Buscar</button>
+        </form>
+    </section>
+
+    <ul class="lista-orientaciones">
+        <li class="orientacion">
+                <img src="../IMAGENES/N°5.png" alt="Ciencias Naturales" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Nº5 Mar de Cobo (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        Escuela pública con una fuerte orientación ambiental. Su propuesta de Ciencias Naturales busca despertar el interés por la biología, la química y la ecología. Promueve el trabajo en laboratorio y la investigación de los ecosistemas locales, fomentando la conciencia ambiental y el pensamiento científico.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/escuela_argentina_modelo_logo.jpeg" alt="Ciencia Naturales" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Argentina Modelo (CABA)</h2>
+                    <p class="descripcion">
+                        Institución privada y bilingüe de gran trayectoria. El bachillerato en Ciencias Naturales combina la enseñanza experimental de las ciencias con un enfoque humanístico. La escuela incentiva el método científico, el razonamiento lógico y la participación en proyectos de investigación.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Instituto-Educativo-Siglo-XXI-–-GBA.png" alt="Ciencia Naturales" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Educativo Siglo XXI (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        Instituto privado con visión moderna. Su orientación en Ciencias Naturales se centra en temas de salud, ambiente y sostenibilidad. Busca formar estudiantes críticos, capaces de comprender los procesos naturales y aplicar conocimientos científicos en la vida cotidiana.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/ESSO.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">E.E.S.O. Nº429 “M. Vecchioli” (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        Escuela pública orientada a la Economía y Administración, que prepara a los estudiantes en contabilidad, gestión de empresas y economía aplicada. Promueve el desarrollo del espíritu emprendedor y el análisis de contextos económicos locales y globales.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/VECHIOLI.jpg" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Nº4 La Costa (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        Escuela pública que ofrece una formación práctica en administración, economía regional y finanzas personales. Su enfoque apunta al emprendimiento local y al desarrollo de cooperativas escolares, acercando a los alumnos al mundo del trabajo y la gestión.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/ime-c4-caba.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Madre de los Emigrantes (CABA)</h2>
+                    <p class="descripcion">
+                        Institución privada de orientación católica. En la modalidad de Economía y Administración, ofrece una sólida formación en liderazgo, ética empresarial y gestión organizacional. Su objetivo es integrar valores humanos con conocimientos contables y de administración moderna.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/UBA.jpg" alt="Tecnologías de la Información y la Comunicación (TIC)" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica de la UBA (ETEC UBA)</h2>
+                    <p class="descripcion">
+                        Escuela pública universitaria dependiente de la Universidad de Buenos Aires. Su bachillerato técnico en TIC combina informática, programación, robótica, análisis de datos y pensamiento computacional. Forma estudiantes con capacidades digitales avanzadas y una sólida base científica.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/NUEVA.jpeg" alt="Tecnologías de la Información y la Comunicación (TIC)" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Nueva Escuela Secundaria (NES CABA)</h2>
+                    <p class="descripcion">
+                        Escuela pública dependiente del Gobierno de la Ciudad. Su modalidad de Informática y TIC desarrolla competencias en programación, diseño web, ofimática, y cultura digital. Promueve la creatividad y el uso responsable de las tecnologías en distintos ámbitos sociales.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/MAR.jpg" alt="Tecnologías de la Información y la Comunicación (TIC)" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Técnica Nº2 “Educación y Trabajo” (Mar del Plata)</h2>
+                    <p class="descripcion">
+                        Institución técnica pública con título de Técnico en Informática Profesional y Personal. Su enseñanza combina hardware, software, redes y mantenimiento de sistemas. Los estudiantes realizan proyectos prácticos relacionados con la automatización y la programación.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/El_Cuba.png" alt="Electronica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº28 “República Francesa” (CABA)</h2>
+                    <p class="descripcion">
+                        Reconocida escuela técnica pública especializada en Electrónica. Su formación abarca sistemas digitales, automatización, robótica y telecomunicaciones. Cuenta con laboratorios modernos y un enfoque en la innovación tecnológica.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Encabezado.PNG" alt="Electronica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº8 “Ing. y Dr. Ángel Gallardo” (Avellaneda)</h2>
+                    <p class="descripcion">
+                        Escuela pública con orientaciones en Mecánica, Electromecánica y Electrónica. Su propuesta en electrónica se enfoca en circuitos analógicos, mantenimiento industrial y sistemas automatizados. Fomenta la práctica en talleres y proyectos de ingeniería básica.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/MADERO.jpeg" alt="Electronica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Madero (Ciudad Madero, Buenos Aires)</h2>
+                    <p class="descripcion">
+                        Instituto técnico privado con orientación en Electrónica y Telecomunicaciones. Brinda formación en microcontroladores, sistemas de comunicación, robótica y energías aplicadas. Posee una larga trayectoria en la educación técnica y tecnológica.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/N°9.jpg" alt="Mecanica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº9 “Ing. Luis A. Huergo” (CABA)</h2>
+                    <p class="descripcion">
+                        Una de las escuelas técnicas más prestigiosas del país. Ofrece la especialidad en Mecánica, con formación en diseño, fabricación, mantenimiento y automatización industrial. Sus egresados están capacitados para trabajar en industrias o continuar estudios de ingeniería.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Encabezado.PNG" alt="Mecanica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº8 “Ing. y Dr. Ángel Gallardo” (Avellaneda)</h2>
+                    <p class="descripcion">
+                        En su orientación Mecánica, se centra en la metalurgia, motores y sistemas electromecánicos. Los alumnos trabajan con herramientas y maquinarias reales, desarrollando competencias técnicas aplicables al sector productivo.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/images.jpeg" alt="Mecanica" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº32 “Gral. José de San Martín” (CABA)</h2>
+                    <p class="descripcion">
+                        Escuela pública con orientación en Mecánica, Automotores y Computación. Su formación combina conocimientos de diseño asistido por computadora (CAD), mantenimiento de vehículos y tecnología aplicada. Promueve la innovación y el trabajo práctico constante.
+                    </p>
+                </div>
+            </li>
+    </ul>
+</main>
+</body>
+</html>

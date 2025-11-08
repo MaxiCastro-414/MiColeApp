@@ -1,0 +1,254 @@
+/* Reset básico y variables */
+:root {
+    --color-primary: #695829;
+    --color-secondary: #c7ae6a;
+    --color-text: #fff;
+    --color-hover: #000;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-accent: cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary), var(--color-primary));
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: var(--font-main);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    flex-wrap: wrap;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+.logo {
+    height: 80px;
+    margin-right: 12px;
+    object-fit: contain;
+}
+
+.nombre {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* NAVEGACIÓN */
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--color-hover);
+}
+
+/* ORIENTACIONES */
+.orientaciones {
+    padding: 2rem 5%;
+}
+
+.lista-orientaciones {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.orientacion {
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.img-or {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido-orientacion {
+    padding: 1.5rem;
+}
+
+.nombre-orientacion {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    font-family: var(--font-accent);
+    font-weight: bold;
+}
+
+.descripcion {
+    font-size: 1.1rem;
+    text-align: justify;
+    font-weight: 500;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .orientacion {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .img-or {
+        width: 35%;
+        max-height: none;
+    }
+
+    .contenido-orientacion {
+        width: 65%;
+        padding: 2rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .orientacion {
+        gap: 0;
+    }
+
+    .img-or {
+        width: 400px;
+        min-height: 300px;
+    }
+
+    .contenido-orientacion {
+        width: calc(100% - 400px);
+    }
+}
+/* BUSCADOR DE FILTROS */
+.buscador-filtros {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.titulo-buscador {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    font-family: var(--font-accent);
+    text-align: center;
+}
+
+.formulario-busqueda {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.campo-filtro label {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.campo-filtro select,
+.campo-filtro input[type="text"] {
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+}
+
+.campo-turno {
+    align-items: flex-start;
+}
+
+.grupo-turnos {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.grupo-turnos label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.btn-buscar {
+    padding: 0.8rem 1.5rem;
+    background-color: var(--color-secondary);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+}
+
+.btn-buscar:hover {
+    background-color: #e0c980;
+}
+
+/* RESPONSIVE - Buscador */
+@media (min-width: 768px) {
+    .formulario-busqueda {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: end;
+        gap: 1.5rem;
+    }
+
+    .campo-filtro {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .campo-turno {
+        align-items: center;
+    }
+
+    .btn-buscar {
+        align-self: center;
+    }
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Orientaciones académicas disponibles en MiColeApp" />
+    <link rel="stylesheet" href="estilo.css"/>
+    <title>MiColeApp - Escuelas</title>
+</head>
+<body>
+    <header>
+        <a href="MiColeApp.html" class="logo-link">
+            <img src="../IMAGENES/image 4.png" alt="Logo de MiColeApp" class="logo" />
+            <h1 class="nombre">MiColeApp</h1>
+        </a>
+        <nav aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="../Yo/MiColeApp.html" class="nav-link" target="_blank">Inicio</a></li>
+                <li><a href="MiColeApp-Orientaciones.html" class="nav-link" aria-current="page" target="_blank">Orientaciones</a></li>
+                <li><a href="MiColeApp-Escuelas.html" class="nav-link" target="_blank">Escuelas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="orientaciones">
+    <section class="buscador-filtros">
+        <h2 class="titulo-buscador">Buscar escuelas por filtros</h2>
+        <form id="formulario-busqueda" class="formulario-busqueda">
+            <div class="campo-filtro">
+                <label for="orientacion">Orientación:</label>
+                <select id="orientacion" name="orientacion">
+                    <option value="">Todas</option>
+                    <option value="Ciencias Naturales">Ciencias Naturales</option>
+                    <option value="Economía y Administración">Economía y Administración</option>
+                    <option value="TIC">Tecnologías de la Información y la Comunicación (TIC)</option>
+                </select>
+            </div>
+
+            <div class="campo-filtro">
+                <label for="ubicacion">Ubicación o barrio:</label>
+                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Palermo, La Plata, etc.">
+            </div>
+
+            <div class="campo-filtro campo-turno">
+                <label>Turno:</label>
+                <div class="grupo-turnos">
+                    <label>
+                        <input type="radio" name="turno" value="mañana"> Mañana
+                    </label>
+                    <label>
+                        <input type="radio" name="turno" value="tarde"> Tarde
+                    </label>
+                    <label>
+                        <input type="radio" name="turno" value=""> Ambos
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-buscar">Buscar</button>
+        </form>
+    </section>
+
+    <ul class="lista-orientaciones">
+        <li class="orientacion">
+                <img src="../IMAGENES/ciencias-sociales.jpg" alt="Ciencias Naturales" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Nº5 Mar de Cobo (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        La orientación en Ciencias Naturales tiene como objetivo que los estudiantes comprendan en profundidad los fenómenos naturales y los procesos que ocurren en el entorno físico, químico y biológico. A través del estudio sistemático de disciplinas como biología, química, física, geología y ecología, se busca desarrollar una mirada crítica, reflexiva y científica sobre el mundo que nos rodea. Los alumnos aprenden a observar, formular hipótesis, experimentar y analizar resultados, aplicando el método científico como herramienta para la búsqueda de respuestas. También se promueve la conciencia ambiental y la valoración del equilibrio ecológico, entendiendo la importancia del uso racional de los recursos naturales y del impacto de la actividad humana sobre el planeta. En esta orientación se trabajan proyectos de laboratorio, investigaciones y actividades de campo que fortalecen la curiosidad y el pensamiento analítico. El perfil del egresado apunta a una persona con interés por la ciencia, la tecnología y el ambiente, capaz de aplicar sus conocimientos para resolver problemas concretos. El egresado de esta orientación está preparado para continuar estudios superiores en áreas como medicina, biología, bioquímica, biotecnología, farmacia, ingeniería ambiental o docencia en ciencias naturales, entre muchas otras. Además, esta formación aporta una base sólida de pensamiento lógico y analítico útil para cualquier ámbito profesional.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/economia-ya-admin.jpeg" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Argentina Modelo (CABA)</h2>
+                    <p class="descripcion">
+                        Esta orientación brinda conocimientos sobre el funcionamiento de la economía, las organizaciones y los procesos administrativos. Se estudian temas como contabilidad, gestión, recursos humanos, marketing, comercio, finanzas y legislación básica. Los estudiantes aprenden a planificar, organizar y controlar actividades dentro de una empresa o institución, y desarrollan habilidades para el trabajo en equipo, la toma de decisiones y la resolución de problemas. El objetivo es formar jóvenes con una visión emprendedora, capaces de entender el contexto económico y participar en proyectos productivos o sociales. Es una base ideal para continuar estudios en administración, economía, contaduría o gestión empresarial.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/tic.jpeg" alt="Tecnologías de la Información y la Comunicación (TIC)" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Educativo Siglo XXI (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        La orientación en Informática o TIC se centra en el aprendizaje del uso, diseño y comprensión de las tecnologías digitales. Los estudiantes adquieren conocimientos en programación, redes, hardware, software, bases de datos, ciberseguridad y comunicación digital. Se promueve el pensamiento lógico, la creatividad y la resolución de problemas mediante herramientas tecnológicas. Además, los alumnos aprenden sobre la ética digital y el uso responsable de la información. Esta orientación abre las puertas a carreras como ingeniería en sistemas, desarrollo de software, análisis de datos, robótica o diseño multimedia.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Electronica.jpg" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">E.E.S.O. Nº429 “M. Vecchioli” (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        La orientación en Electrónica se centra en el estudio, diseño y mantenimiento de sistemas electrónicos analógicos y digitales. Los estudiantes aprenden a trabajar con componentes como resistencias, transistores, microcontroladores y sensores, desarrollando proyectos que pueden ir desde alarmas, fuentes de alimentación, automatizaciones y sistemas de control. Además, esta orientación fomenta la lógica, la programación de dispositivos embebidos (como Arduino o PLC) y la lectura de planos eléctricos. Los egresados pueden desempeñarse en empresas tecnológicas, de telecomunicaciones o dedicarse al mantenimiento de equipos electrónicos e incluso continuar estudios en ingeniería electrónica o mecatrónica.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Nº4 La Costa (Buenos Aires)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Madre de los Emigrantes (CABA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica de la UBA (ETEC UBA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Nueva Escuela Secundaria (NES CABA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Secundaria Técnica Nº2 “Educación y Trabajo” (Mar del Plata)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº28 “República Francesa” (CABA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº8 “Ing. y Dr. Ángel Gallardo” (Avellaneda)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Instituto Madero (Ciudad Madero, Buenos Aires)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº9 “Ing. Luis A. Huergo” (CABA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº8 “Ing. y Dr. Ángel Gallardo” (Avellaneda)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+
+            <li class="orientacion">
+                <img src="../IMAGENES/Mecanica.png" alt="Economía y Administración" class="img-or" />
+                <div class="contenido-orientacion">
+                    <h2 class="nombre-orientacion">Escuela Técnica Nº32 “Gral. José de San Martín” (CABA)</h2>
+                    <p class="descripcion">
+                        La orientación en Mecánica se enfoca en el estudio, diseño, fabricación, mantenimiento y reparación de sistemas mecánicos, es decir, todo lo relacionado con máquinas, motores, herramientas, estructuras metálicas y procesos de manufactura. Durante la formación, los estudiantes aprenden a interpretar planos técnicos, medir y mecanizar piezas, conocer distintos materiales (metales, aleaciones, plásticos técnicos), y utilizar herramientas manuales y de máquinas (torno, fresadora, soldadora, impresora 3D, etc.). También se forman en dibujo técnico asistido por computadora (CAD) y fundamentos de automatización y control.
+                    </p>
+                </div>
+            </li>
+    </ul>
+</main>
+</body>
+</html>
